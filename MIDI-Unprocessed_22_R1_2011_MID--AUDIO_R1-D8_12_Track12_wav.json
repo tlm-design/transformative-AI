@@ -1,0 +1,6483 @@
+{
+  "metadata": {
+    "type": "metadata",
+    "ticks_per_beat": 384
+  },
+  "tracks": [
+    [
+      {
+        "type": "tempo",
+        "time": 0,
+        "tempo": 500000
+      },
+      {
+        "type": "time_signature",
+        "time": 0,
+        "numerator": 4,
+        "denominator": 4
+      }
+    ],
+    [
+      {
+        "type": "program_change",
+        "time": 0,
+        "channel": 0,
+        "program": 0
+      },
+      {
+        "type": "control_change",
+        "time": 0,
+        "channel": 0,
+        "control": 64,
+        "value": 78
+      },
+      {
+        "type": "control_change",
+        "time": 0,
+        "channel": 0,
+        "control": 67,
+        "value": 0
+      },
+      {
+        "type": "control_change",
+        "time": 7,
+        "channel": 0,
+        "control": 64,
+        "value": 82
+      },
+      {
+        "type": "control_change",
+        "time": 23,
+        "channel": 0,
+        "control": 64,
+        "value": 89
+      },
+      {
+        "type": "control_change",
+        "time": 37,
+        "channel": 0,
+        "control": 64,
+        "value": 101
+      },
+      {
+        "type": "control_change",
+        "time": 52,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 784,
+        "channel": 0,
+        "note": 43,
+        "velocity": 92
+      },
+      {
+        "type": "note_on",
+        "time": 1537,
+        "channel": 0,
+        "note": 67,
+        "velocity": 74
+      },
+      {
+        "type": "control_change",
+        "time": 1588,
+        "channel": 0,
+        "control": 64,
+        "value": 113
+      },
+      {
+        "type": "note_on",
+        "time": 1598,
+        "channel": 0,
+        "note": 62,
+        "velocity": 91
+      },
+      {
+        "type": "control_change",
+        "time": 1603,
+        "channel": 0,
+        "control": 64,
+        "value": 74
+      },
+      {
+        "type": "control_change",
+        "time": 1619,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "note_on",
+        "time": 1625,
+        "channel": 0,
+        "note": 67,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 1634,
+        "channel": 0,
+        "control": 64,
+        "value": 26
+      },
+      {
+        "type": "control_change",
+        "time": 1649,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "control_change",
+        "time": 1710,
+        "channel": 0,
+        "control": 64,
+        "value": 29
+      },
+      {
+        "type": "control_change",
+        "time": 1733,
+        "channel": 0,
+        "control": 64,
+        "value": 34
+      },
+      {
+        "type": "control_change",
+        "time": 1762,
+        "channel": 0,
+        "control": 64,
+        "value": 36
+      },
+      {
+        "type": "control_change",
+        "time": 1778,
+        "channel": 0,
+        "control": 64,
+        "value": 47
+      },
+      {
+        "type": "control_change",
+        "time": 1793,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 1808,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "control_change",
+        "time": 1824,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 1839,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 1855,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "control_change",
+        "time": 1870,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "control_change",
+        "time": 1884,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 1900,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 1915,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 1930,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 1946,
+        "channel": 0,
+        "control": 64,
+        "value": 78
+      },
+      {
+        "type": "control_change",
+        "time": 1960,
+        "channel": 0,
+        "control": 64,
+        "value": 80
+      },
+      {
+        "type": "control_change",
+        "time": 1976,
+        "channel": 0,
+        "control": 64,
+        "value": 83
+      },
+      {
+        "type": "control_change",
+        "time": 1991,
+        "channel": 0,
+        "control": 64,
+        "value": 87
+      },
+      {
+        "type": "control_change",
+        "time": 2005,
+        "channel": 0,
+        "control": 64,
+        "value": 94
+      },
+      {
+        "type": "control_change",
+        "time": 2021,
+        "channel": 0,
+        "control": 64,
+        "value": 102
+      },
+      {
+        "type": "control_change",
+        "time": 2036,
+        "channel": 0,
+        "control": 64,
+        "value": 121
+      },
+      {
+        "type": "control_change",
+        "time": 2051,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 2259,
+        "channel": 0,
+        "note": 65,
+        "velocity": 81
+      },
+      {
+        "type": "note_on",
+        "time": 2270,
+        "channel": 0,
+        "note": 62,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 2310,
+        "channel": 0,
+        "control": 64,
+        "value": 90
+      },
+      {
+        "type": "control_change",
+        "time": 2325,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "note_on",
+        "time": 2328,
+        "channel": 0,
+        "note": 63,
+        "velocity": 74
+      },
+      {
+        "type": "control_change",
+        "time": 2341,
+        "channel": 0,
+        "control": 64,
+        "value": 54
+      },
+      {
+        "type": "control_change",
+        "time": 2356,
+        "channel": 0,
+        "control": 64,
+        "value": 19
+      },
+      {
+        "type": "note_on",
+        "time": 2358,
+        "channel": 0,
+        "note": 65,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 2371,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "control_change",
+        "time": 2501,
+        "channel": 0,
+        "control": 64,
+        "value": 12
+      },
+      {
+        "type": "control_change",
+        "time": 2515,
+        "channel": 0,
+        "control": 64,
+        "value": 39
+      },
+      {
+        "type": "control_change",
+        "time": 2530,
+        "channel": 0,
+        "control": 64,
+        "value": 47
+      },
+      {
+        "type": "control_change",
+        "time": 2577,
+        "channel": 0,
+        "control": 64,
+        "value": 50
+      },
+      {
+        "type": "control_change",
+        "time": 2591,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 2606,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 2622,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 2653,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 2668,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 2683,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "control_change",
+        "time": 2698,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 2713,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 2728,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 2744,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 2759,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 2775,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 2790,
+        "channel": 0,
+        "control": 64,
+        "value": 81
+      },
+      {
+        "type": "control_change",
+        "time": 2804,
+        "channel": 0,
+        "control": 64,
+        "value": 91
+      },
+      {
+        "type": "control_change",
+        "time": 2820,
+        "channel": 0,
+        "control": 64,
+        "value": 112
+      },
+      {
+        "type": "control_change",
+        "time": 2835,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 2983,
+        "channel": 0,
+        "note": 58,
+        "velocity": 63
+      },
+      {
+        "type": "note_on",
+        "time": 3059,
+        "channel": 0,
+        "note": 57,
+        "velocity": 66
+      },
+      {
+        "type": "control_change",
+        "time": 3062,
+        "channel": 0,
+        "control": 64,
+        "value": 98
+      },
+      {
+        "type": "note_on",
+        "time": 3062,
+        "channel": 0,
+        "note": 58,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 3077,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 3093,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 3109,
+        "channel": 0,
+        "control": 64,
+        "value": 49
+      },
+      {
+        "type": "control_change",
+        "time": 3124,
+        "channel": 0,
+        "control": 64,
+        "value": 32
+      },
+      {
+        "type": "control_change",
+        "time": 3140,
+        "channel": 0,
+        "control": 64,
+        "value": 28
+      },
+      {
+        "type": "control_change",
+        "time": 3154,
+        "channel": 0,
+        "control": 64,
+        "value": 29
+      },
+      {
+        "type": "control_change",
+        "time": 3169,
+        "channel": 0,
+        "control": 64,
+        "value": 35
+      },
+      {
+        "type": "control_change",
+        "time": 3185,
+        "channel": 0,
+        "control": 64,
+        "value": 43
+      },
+      {
+        "type": "control_change",
+        "time": 3200,
+        "channel": 0,
+        "control": 64,
+        "value": 47
+      },
+      {
+        "type": "control_change",
+        "time": 3216,
+        "channel": 0,
+        "control": 64,
+        "value": 49
+      },
+      {
+        "type": "control_change",
+        "time": 3230,
+        "channel": 0,
+        "control": 64,
+        "value": 50
+      },
+      {
+        "type": "control_change",
+        "time": 3245,
+        "channel": 0,
+        "control": 64,
+        "value": 53
+      },
+      {
+        "type": "control_change",
+        "time": 3269,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "control_change",
+        "time": 3283,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 3299,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 3329,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "control_change",
+        "time": 3345,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 3359,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "control_change",
+        "time": 3375,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 3390,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 3405,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 3421,
+        "channel": 0,
+        "control": 64,
+        "value": 69
+      },
+      {
+        "type": "control_change",
+        "time": 3435,
+        "channel": 0,
+        "control": 64,
+        "value": 70
+      },
+      {
+        "type": "control_change",
+        "time": 3450,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 3466,
+        "channel": 0,
+        "control": 64,
+        "value": 72
+      },
+      {
+        "type": "control_change",
+        "time": 3481,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 3496,
+        "channel": 0,
+        "control": 64,
+        "value": 80
+      },
+      {
+        "type": "control_change",
+        "time": 3511,
+        "channel": 0,
+        "control": 64,
+        "value": 86
+      },
+      {
+        "type": "control_change",
+        "time": 3526,
+        "channel": 0,
+        "control": 64,
+        "value": 92
+      },
+      {
+        "type": "control_change",
+        "time": 3542,
+        "channel": 0,
+        "control": 64,
+        "value": 100
+      },
+      {
+        "type": "control_change",
+        "time": 3557,
+        "channel": 0,
+        "control": 64,
+        "value": 117
+      },
+      {
+        "type": "control_change",
+        "time": 3573,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 3693,
+        "channel": 0,
+        "note": 60,
+        "velocity": 59
+      },
+      {
+        "type": "note_on",
+        "time": 3728,
+        "channel": 0,
+        "note": 57,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 3784,
+        "channel": 0,
+        "note": 54,
+        "velocity": 57
+      },
+      {
+        "type": "note_on",
+        "time": 3805,
+        "channel": 0,
+        "note": 60,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 3816,
+        "channel": 0,
+        "control": 64,
+        "value": 85
+      },
+      {
+        "type": "control_change",
+        "time": 3831,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 3845,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 3861,
+        "channel": 0,
+        "control": 64,
+        "value": 48
+      },
+      {
+        "type": "control_change",
+        "time": 3876,
+        "channel": 0,
+        "control": 64,
+        "value": 42
+      },
+      {
+        "type": "control_change",
+        "time": 3890,
+        "channel": 0,
+        "control": 64,
+        "value": 43
+      },
+      {
+        "type": "control_change",
+        "time": 3906,
+        "channel": 0,
+        "control": 64,
+        "value": 48
+      },
+      {
+        "type": "control_change",
+        "time": 3922,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 3938,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "control_change",
+        "time": 3953,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "control_change",
+        "time": 3968,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 3984,
+        "channel": 0,
+        "control": 64,
+        "value": 70
+      },
+      {
+        "type": "control_change",
+        "time": 3998,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 4014,
+        "channel": 0,
+        "control": 64,
+        "value": 81
+      },
+      {
+        "type": "control_change",
+        "time": 4037,
+        "channel": 0,
+        "control": 64,
+        "value": 93
+      },
+      {
+        "type": "control_change",
+        "time": 4053,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 4202,
+        "channel": 0,
+        "note": 63,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 4364,
+        "channel": 0,
+        "note": 63,
+        "velocity": 60
+      },
+      {
+        "type": "note_on",
+        "time": 4415,
+        "channel": 0,
+        "note": 62,
+        "velocity": 69
+      },
+      {
+        "type": "note_on",
+        "time": 4444,
+        "channel": 0,
+        "note": 62,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 4502,
+        "channel": 0,
+        "note": 62,
+        "velocity": 76
+      },
+      {
+        "type": "control_change",
+        "time": 4508,
+        "channel": 0,
+        "control": 64,
+        "value": 107
+      },
+      {
+        "type": "note_on",
+        "time": 4514,
+        "channel": 0,
+        "note": 63,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 4523,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 4538,
+        "channel": 0,
+        "control": 64,
+        "value": 52
+      },
+      {
+        "type": "control_change",
+        "time": 4553,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "control_change",
+        "time": 4705,
+        "channel": 0,
+        "control": 64,
+        "value": 27
+      },
+      {
+        "type": "control_change",
+        "time": 4720,
+        "channel": 0,
+        "control": 64,
+        "value": 48
+      },
+      {
+        "type": "control_change",
+        "time": 4737,
+        "channel": 0,
+        "control": 64,
+        "value": 53
+      },
+      {
+        "type": "control_change",
+        "time": 4752,
+        "channel": 0,
+        "control": 64,
+        "value": 54
+      },
+      {
+        "type": "control_change",
+        "time": 4766,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 4782,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 4804,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 4820,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 4835,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 4850,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 4866,
+        "channel": 0,
+        "control": 64,
+        "value": 76
+      },
+      {
+        "type": "control_change",
+        "time": 4881,
+        "channel": 0,
+        "control": 64,
+        "value": 85
+      },
+      {
+        "type": "control_change",
+        "time": 4897,
+        "channel": 0,
+        "control": 64,
+        "value": 99
+      },
+      {
+        "type": "control_change",
+        "time": 4912,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 5147,
+        "channel": 0,
+        "note": 60,
+        "velocity": 70
+      },
+      {
+        "type": "note_on",
+        "time": 5173,
+        "channel": 0,
+        "note": 62,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 5243,
+        "channel": 0,
+        "note": 60,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 5244,
+        "channel": 0,
+        "note": 69,
+        "velocity": 81
+      },
+      {
+        "type": "control_change",
+        "time": 5257,
+        "channel": 0,
+        "control": 64,
+        "value": 78
+      },
+      {
+        "type": "control_change",
+        "time": 5273,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 5288,
+        "channel": 0,
+        "control": 64,
+        "value": 43
+      },
+      {
+        "type": "control_change",
+        "time": 5304,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "control_change",
+        "time": 5365,
+        "channel": 0,
+        "control": 64,
+        "value": 38
+      },
+      {
+        "type": "control_change",
+        "time": 5381,
+        "channel": 0,
+        "control": 64,
+        "value": 50
+      },
+      {
+        "type": "control_change",
+        "time": 5396,
+        "channel": 0,
+        "control": 64,
+        "value": 52
+      },
+      {
+        "type": "control_change",
+        "time": 5410,
+        "channel": 0,
+        "control": 64,
+        "value": 54
+      },
+      {
+        "type": "control_change",
+        "time": 5426,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 5441,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 5456,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 5472,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 5487,
+        "channel": 0,
+        "control": 64,
+        "value": 70
+      },
+      {
+        "type": "control_change",
+        "time": 5502,
+        "channel": 0,
+        "control": 64,
+        "value": 77
+      },
+      {
+        "type": "control_change",
+        "time": 5517,
+        "channel": 0,
+        "control": 64,
+        "value": 89
+      },
+      {
+        "type": "control_change",
+        "time": 5532,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 5577,
+        "channel": 0,
+        "note": 69,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 5838,
+        "channel": 0,
+        "note": 60,
+        "velocity": 54
+      },
+      {
+        "type": "note_on",
+        "time": 5886,
+        "channel": 0,
+        "note": 58,
+        "velocity": 65
+      },
+      {
+        "type": "note_on",
+        "time": 5896,
+        "channel": 0,
+        "note": 60,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 5916,
+        "channel": 0,
+        "note": 58,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 5966,
+        "channel": 0,
+        "control": 64,
+        "value": 113
+      },
+      {
+        "type": "control_change",
+        "time": 5982,
+        "channel": 0,
+        "control": 64,
+        "value": 69
+      },
+      {
+        "type": "note_on",
+        "time": 5988,
+        "channel": 0,
+        "note": 58,
+        "velocity": 64
+      },
+      {
+        "type": "control_change",
+        "time": 5997,
+        "channel": 0,
+        "control": 64,
+        "value": 49
+      },
+      {
+        "type": "control_change",
+        "time": 6012,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "control_change",
+        "time": 6118,
+        "channel": 0,
+        "control": 64,
+        "value": 16
+      },
+      {
+        "type": "control_change",
+        "time": 6148,
+        "channel": 0,
+        "control": 64,
+        "value": 26
+      },
+      {
+        "type": "control_change",
+        "time": 6163,
+        "channel": 0,
+        "control": 64,
+        "value": 49
+      },
+      {
+        "type": "control_change",
+        "time": 6178,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 6192,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 6206,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 6221,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "control_change",
+        "time": 6237,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 6252,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 6268,
+        "channel": 0,
+        "control": 64,
+        "value": 88
+      },
+      {
+        "type": "control_change",
+        "time": 6283,
+        "channel": 0,
+        "control": 64,
+        "value": 111
+      },
+      {
+        "type": "control_change",
+        "time": 6297,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 6310,
+        "channel": 0,
+        "note": 43,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 6332,
+        "channel": 0,
+        "note": 54,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 6594,
+        "channel": 0,
+        "note": 57,
+        "velocity": 56
+      },
+      {
+        "type": "note_on",
+        "time": 6632,
+        "channel": 0,
+        "note": 58,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 6651,
+        "channel": 0,
+        "note": 57,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 6700,
+        "channel": 0,
+        "note": 55,
+        "velocity": 41
+      },
+      {
+        "type": "note_on",
+        "time": 6705,
+        "channel": 0,
+        "note": 58,
+        "velocity": 43
+      },
+      {
+        "type": "control_change",
+        "time": 6747,
+        "channel": 0,
+        "control": 64,
+        "value": 85
+      },
+      {
+        "type": "control_change",
+        "time": 6762,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 6777,
+        "channel": 0,
+        "control": 64,
+        "value": 13
+      },
+      {
+        "type": "control_change",
+        "time": 6792,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "control_change",
+        "time": 6883,
+        "channel": 0,
+        "control": 64,
+        "value": 33
+      },
+      {
+        "type": "control_change",
+        "time": 6898,
+        "channel": 0,
+        "control": 64,
+        "value": 39
+      },
+      {
+        "type": "control_change",
+        "time": 6914,
+        "channel": 0,
+        "control": 64,
+        "value": 44
+      },
+      {
+        "type": "control_change",
+        "time": 6929,
+        "channel": 0,
+        "control": 64,
+        "value": 52
+      },
+      {
+        "type": "control_change",
+        "time": 6943,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 6959,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 6974,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 6990,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "control_change",
+        "time": 7005,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 7019,
+        "channel": 0,
+        "control": 64,
+        "value": 70
+      },
+      {
+        "type": "control_change",
+        "time": 7035,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 7050,
+        "channel": 0,
+        "control": 64,
+        "value": 80
+      },
+      {
+        "type": "control_change",
+        "time": 7065,
+        "channel": 0,
+        "control": 64,
+        "value": 86
+      },
+      {
+        "type": "control_change",
+        "time": 7081,
+        "channel": 0,
+        "control": 64,
+        "value": 97
+      },
+      {
+        "type": "control_change",
+        "time": 7103,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 7303,
+        "channel": 0,
+        "note": 74,
+        "velocity": 84
+      },
+      {
+        "type": "note_on",
+        "time": 7387,
+        "channel": 0,
+        "note": 60,
+        "velocity": 51
+      },
+      {
+        "type": "note_on",
+        "time": 7402,
+        "channel": 0,
+        "note": 69,
+        "velocity": 86
+      },
+      {
+        "type": "control_change",
+        "time": 7423,
+        "channel": 0,
+        "control": 64,
+        "value": 85
+      },
+      {
+        "type": "control_change",
+        "time": 7439,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "note_on",
+        "time": 7442,
+        "channel": 0,
+        "note": 74,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 7454,
+        "channel": 0,
+        "control": 64,
+        "value": 52
+      },
+      {
+        "type": "control_change",
+        "time": 7470,
+        "channel": 0,
+        "control": 64,
+        "value": 36
+      },
+      {
+        "type": "control_change",
+        "time": 7485,
+        "channel": 0,
+        "control": 64,
+        "value": 20
+      },
+      {
+        "type": "control_change",
+        "time": 7499,
+        "channel": 0,
+        "control": 64,
+        "value": 17
+      },
+      {
+        "type": "control_change",
+        "time": 7515,
+        "channel": 0,
+        "control": 64,
+        "value": 20
+      },
+      {
+        "type": "note_on",
+        "time": 7519,
+        "channel": 0,
+        "note": 58,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 7530,
+        "channel": 0,
+        "control": 64,
+        "value": 38
+      },
+      {
+        "type": "control_change",
+        "time": 7545,
+        "channel": 0,
+        "control": 64,
+        "value": 50
+      },
+      {
+        "type": "control_change",
+        "time": 7561,
+        "channel": 0,
+        "control": 64,
+        "value": 52
+      },
+      {
+        "type": "control_change",
+        "time": 7575,
+        "channel": 0,
+        "control": 64,
+        "value": 53
+      },
+      {
+        "type": "control_change",
+        "time": 7591,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 7606,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 7621,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 7636,
+        "channel": 0,
+        "control": 64,
+        "value": 69
+      },
+      {
+        "type": "control_change",
+        "time": 7651,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 7667,
+        "channel": 0,
+        "control": 64,
+        "value": 74
+      },
+      {
+        "type": "control_change",
+        "time": 7682,
+        "channel": 0,
+        "control": 64,
+        "value": 81
+      },
+      {
+        "type": "control_change",
+        "time": 7697,
+        "channel": 0,
+        "control": 64,
+        "value": 98
+      },
+      {
+        "type": "control_change",
+        "time": 7712,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 7996,
+        "channel": 0,
+        "note": 72,
+        "velocity": 74
+      },
+      {
+        "type": "note_on",
+        "time": 8105,
+        "channel": 0,
+        "note": 62,
+        "velocity": 57
+      },
+      {
+        "type": "note_on",
+        "time": 8108,
+        "channel": 0,
+        "note": 70,
+        "velocity": 83
+      },
+      {
+        "type": "control_change",
+        "time": 8116,
+        "channel": 0,
+        "control": 64,
+        "value": 89
+      },
+      {
+        "type": "control_change",
+        "time": 8131,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 8145,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "note_on",
+        "time": 8148,
+        "channel": 0,
+        "note": 72,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 8161,
+        "channel": 0,
+        "control": 64,
+        "value": 46
+      },
+      {
+        "type": "note_on",
+        "time": 8166,
+        "channel": 0,
+        "note": 60,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 8176,
+        "channel": 0,
+        "control": 64,
+        "value": 28
+      },
+      {
+        "type": "control_change",
+        "time": 8192,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "note_on",
+        "time": 8220,
+        "channel": 0,
+        "note": 69,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 8749,
+        "channel": 0,
+        "note": 65,
+        "velocity": 62
+      },
+      {
+        "type": "note_on",
+        "time": 8848,
+        "channel": 0,
+        "note": 64,
+        "velocity": 61
+      },
+      {
+        "type": "note_on",
+        "time": 8849,
+        "channel": 0,
+        "note": 65,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 9440,
+        "channel": 0,
+        "note": 67,
+        "velocity": 56
+      },
+      {
+        "type": "note_on",
+        "time": 9501,
+        "channel": 0,
+        "note": 64,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 9555,
+        "channel": 0,
+        "note": 61,
+        "velocity": 48
+      },
+      {
+        "type": "control_change",
+        "time": 9593,
+        "channel": 0,
+        "control": 64,
+        "value": 20
+      },
+      {
+        "type": "note_on",
+        "time": 9597,
+        "channel": 0,
+        "note": 67,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 9606,
+        "channel": 0,
+        "note": 62,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 9608,
+        "channel": 0,
+        "control": 64,
+        "value": 21
+      },
+      {
+        "type": "control_change",
+        "time": 9624,
+        "channel": 0,
+        "control": 64,
+        "value": 22
+      },
+      {
+        "type": "control_change",
+        "time": 9639,
+        "channel": 0,
+        "control": 64,
+        "value": 29
+      },
+      {
+        "type": "control_change",
+        "time": 9654,
+        "channel": 0,
+        "control": 64,
+        "value": 43
+      },
+      {
+        "type": "control_change",
+        "time": 9670,
+        "channel": 0,
+        "control": 64,
+        "value": 49
+      },
+      {
+        "type": "control_change",
+        "time": 9685,
+        "channel": 0,
+        "control": 64,
+        "value": 50
+      },
+      {
+        "type": "control_change",
+        "time": 9701,
+        "channel": 0,
+        "control": 64,
+        "value": 50
+      },
+      {
+        "type": "control_change",
+        "time": 9716,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 9730,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 9746,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 9761,
+        "channel": 0,
+        "control": 64,
+        "value": 72
+      },
+      {
+        "type": "control_change",
+        "time": 9776,
+        "channel": 0,
+        "control": 64,
+        "value": 80
+      },
+      {
+        "type": "control_change",
+        "time": 9792,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 9957,
+        "channel": 0,
+        "note": 70,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 10120,
+        "channel": 0,
+        "note": 70,
+        "velocity": 65
+      },
+      {
+        "type": "note_on",
+        "time": 10181,
+        "channel": 0,
+        "note": 70,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 10187,
+        "channel": 0,
+        "note": 69,
+        "velocity": 71
+      },
+      {
+        "type": "note_on",
+        "time": 10212,
+        "channel": 0,
+        "note": 69,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 10241,
+        "channel": 0,
+        "note": 70,
+        "velocity": 54
+      },
+      {
+        "type": "note_on",
+        "time": 10281,
+        "channel": 0,
+        "note": 70,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 10283,
+        "channel": 0,
+        "note": 69,
+        "velocity": 77
+      },
+      {
+        "type": "control_change",
+        "time": 10315,
+        "channel": 0,
+        "control": 64,
+        "value": 78
+      },
+      {
+        "type": "control_change",
+        "time": 10330,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 10346,
+        "channel": 0,
+        "control": 64,
+        "value": 39
+      },
+      {
+        "type": "control_change",
+        "time": 10361,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "control_change",
+        "time": 10437,
+        "channel": 0,
+        "control": 64,
+        "value": 24
+      },
+      {
+        "type": "control_change",
+        "time": 10451,
+        "channel": 0,
+        "control": 64,
+        "value": 25
+      },
+      {
+        "type": "control_change",
+        "time": 10483,
+        "channel": 0,
+        "control": 64,
+        "value": 34
+      },
+      {
+        "type": "control_change",
+        "time": 10498,
+        "channel": 0,
+        "control": 64,
+        "value": 49
+      },
+      {
+        "type": "control_change",
+        "time": 10514,
+        "channel": 0,
+        "control": 64,
+        "value": 54
+      },
+      {
+        "type": "control_change",
+        "time": 10559,
+        "channel": 0,
+        "control": 64,
+        "value": 54
+      },
+      {
+        "type": "control_change",
+        "time": 10574,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 10590,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 10635,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 10650,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 10666,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "control_change",
+        "time": 10680,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "control_change",
+        "time": 10711,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 10725,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 10741,
+        "channel": 0,
+        "control": 64,
+        "value": 72
+      },
+      {
+        "type": "control_change",
+        "time": 10756,
+        "channel": 0,
+        "control": 64,
+        "value": 80
+      },
+      {
+        "type": "control_change",
+        "time": 10771,
+        "channel": 0,
+        "control": 64,
+        "value": 90
+      },
+      {
+        "type": "control_change",
+        "time": 10787,
+        "channel": 0,
+        "control": 64,
+        "value": 110
+      },
+      {
+        "type": "control_change",
+        "time": 10801,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 10918,
+        "channel": 0,
+        "note": 67,
+        "velocity": 68
+      },
+      {
+        "type": "note_on",
+        "time": 10966,
+        "channel": 0,
+        "note": 69,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 11024,
+        "channel": 0,
+        "note": 67,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 11033,
+        "channel": 0,
+        "note": 76,
+        "velocity": 80
+      },
+      {
+        "type": "control_change",
+        "time": 11037,
+        "channel": 0,
+        "control": 64,
+        "value": 79
+      },
+      {
+        "type": "control_change",
+        "time": 11052,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 11068,
+        "channel": 0,
+        "control": 64,
+        "value": 40
+      },
+      {
+        "type": "control_change",
+        "time": 11083,
+        "channel": 0,
+        "control": 64,
+        "value": 21
+      },
+      {
+        "type": "control_change",
+        "time": 11097,
+        "channel": 0,
+        "control": 64,
+        "value": 18
+      },
+      {
+        "type": "control_change",
+        "time": 11113,
+        "channel": 0,
+        "control": 64,
+        "value": 25
+      },
+      {
+        "type": "control_change",
+        "time": 11128,
+        "channel": 0,
+        "control": 64,
+        "value": 46
+      },
+      {
+        "type": "control_change",
+        "time": 11144,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 11159,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 11173,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 11189,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "control_change",
+        "time": 11204,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 11220,
+        "channel": 0,
+        "control": 64,
+        "value": 70
+      },
+      {
+        "type": "control_change",
+        "time": 11235,
+        "channel": 0,
+        "control": 64,
+        "value": 76
+      },
+      {
+        "type": "control_change",
+        "time": 11250,
+        "channel": 0,
+        "control": 64,
+        "value": 82
+      },
+      {
+        "type": "control_change",
+        "time": 11265,
+        "channel": 0,
+        "control": 64,
+        "value": 93
+      },
+      {
+        "type": "control_change",
+        "time": 11280,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 11426,
+        "channel": 0,
+        "note": 76,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 11603,
+        "channel": 0,
+        "note": 67,
+        "velocity": 74
+      },
+      {
+        "type": "note_on",
+        "time": 11666,
+        "channel": 0,
+        "note": 67,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 11679,
+        "channel": 0,
+        "note": 66,
+        "velocity": 73
+      },
+      {
+        "type": "note_on",
+        "time": 11742,
+        "channel": 0,
+        "note": 66,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 11746,
+        "channel": 0,
+        "control": 64,
+        "value": 81
+      },
+      {
+        "type": "note_on",
+        "time": 11746,
+        "channel": 0,
+        "note": 67,
+        "velocity": 75
+      },
+      {
+        "type": "control_change",
+        "time": 11761,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 11777,
+        "channel": 0,
+        "control": 64,
+        "value": 33
+      },
+      {
+        "type": "control_change",
+        "time": 11791,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "note_on",
+        "time": 11805,
+        "channel": 0,
+        "note": 66,
+        "velocity": 68
+      },
+      {
+        "type": "note_on",
+        "time": 11818,
+        "channel": 0,
+        "note": 67,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 11853,
+        "channel": 0,
+        "control": 64,
+        "value": 18
+      },
+      {
+        "type": "control_change",
+        "time": 11867,
+        "channel": 0,
+        "control": 64,
+        "value": 40
+      },
+      {
+        "type": "control_change",
+        "time": 11882,
+        "channel": 0,
+        "control": 64,
+        "value": 53
+      },
+      {
+        "type": "control_change",
+        "time": 11898,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "control_change",
+        "time": 11913,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 11944,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 11959,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 11974,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 11989,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 12004,
+        "channel": 0,
+        "control": 64,
+        "value": 70
+      },
+      {
+        "type": "control_change",
+        "time": 12020,
+        "channel": 0,
+        "control": 64,
+        "value": 72
+      },
+      {
+        "type": "note_on",
+        "time": 12022,
+        "channel": 0,
+        "note": 61,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 12035,
+        "channel": 0,
+        "control": 64,
+        "value": 73
+      },
+      {
+        "type": "control_change",
+        "time": 12050,
+        "channel": 0,
+        "control": 64,
+        "value": 76
+      },
+      {
+        "type": "control_change",
+        "time": 12065,
+        "channel": 0,
+        "control": 64,
+        "value": 81
+      },
+      {
+        "type": "control_change",
+        "time": 12080,
+        "channel": 0,
+        "control": 64,
+        "value": 90
+      },
+      {
+        "type": "control_change",
+        "time": 12096,
+        "channel": 0,
+        "control": 64,
+        "value": 108
+      },
+      {
+        "type": "note_on",
+        "time": 12103,
+        "channel": 0,
+        "note": 55,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 12112,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 12355,
+        "channel": 0,
+        "note": 66,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 12380,
+        "channel": 0,
+        "note": 64,
+        "velocity": 55
+      },
+      {
+        "type": "control_change",
+        "time": 12483,
+        "channel": 0,
+        "control": 64,
+        "value": 101
+      },
+      {
+        "type": "note_on",
+        "time": 12484,
+        "channel": 0,
+        "note": 64,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 12495,
+        "channel": 0,
+        "note": 50,
+        "velocity": 44
+      },
+      {
+        "type": "control_change",
+        "time": 12498,
+        "channel": 0,
+        "control": 64,
+        "value": 72
+      },
+      {
+        "type": "note_on",
+        "time": 12500,
+        "channel": 0,
+        "note": 66,
+        "velocity": 58
+      },
+      {
+        "type": "control_change",
+        "time": 12513,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "note_on",
+        "time": 12515,
+        "channel": 0,
+        "note": 62,
+        "velocity": 45
+      },
+      {
+        "type": "control_change",
+        "time": 12528,
+        "channel": 0,
+        "control": 64,
+        "value": 36
+      },
+      {
+        "type": "control_change",
+        "time": 12544,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "note_on",
+        "time": 13050,
+        "channel": 0,
+        "note": 67,
+        "velocity": 59
+      },
+      {
+        "type": "note_on",
+        "time": 13075,
+        "channel": 0,
+        "note": 66,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 13176,
+        "channel": 0,
+        "note": 69,
+        "velocity": 66
+      },
+      {
+        "type": "note_on",
+        "time": 13201,
+        "channel": 0,
+        "note": 67,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 13503,
+        "channel": 0,
+        "note": 60,
+        "velocity": 50
+      },
+      {
+        "type": "note_on",
+        "time": 13619,
+        "channel": 0,
+        "note": 62,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 13823,
+        "channel": 0,
+        "note": 58,
+        "velocity": 53
+      },
+      {
+        "type": "note_on",
+        "time": 13895,
+        "channel": 0,
+        "note": 60,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 14401,
+        "channel": 0,
+        "note": 62,
+        "velocity": 59
+      },
+      {
+        "type": "note_on",
+        "time": 14500,
+        "channel": 0,
+        "note": 67,
+        "velocity": 72
+      },
+      {
+        "type": "note_on",
+        "time": 14595,
+        "channel": 0,
+        "note": 62,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 14665,
+        "channel": 0,
+        "note": 69,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 15087,
+        "channel": 0,
+        "note": 70,
+        "velocity": 62
+      },
+      {
+        "type": "note_on",
+        "time": 15208,
+        "channel": 0,
+        "note": 57,
+        "velocity": 46
+      },
+      {
+        "type": "note_on",
+        "time": 15208,
+        "channel": 0,
+        "note": 72,
+        "velocity": 62
+      },
+      {
+        "type": "note_on",
+        "time": 15251,
+        "channel": 0,
+        "note": 70,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 15257,
+        "channel": 0,
+        "note": 58,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 15380,
+        "channel": 0,
+        "control": 64,
+        "value": 24
+      },
+      {
+        "type": "control_change",
+        "time": 15396,
+        "channel": 0,
+        "control": 64,
+        "value": 34
+      },
+      {
+        "type": "control_change",
+        "time": 15411,
+        "channel": 0,
+        "control": 64,
+        "value": 37
+      },
+      {
+        "type": "control_change",
+        "time": 15427,
+        "channel": 0,
+        "control": 64,
+        "value": 42
+      },
+      {
+        "type": "control_change",
+        "time": 15442,
+        "channel": 0,
+        "control": 64,
+        "value": 50
+      },
+      {
+        "type": "control_change",
+        "time": 15458,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 15472,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 15487,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 15503,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "control_change",
+        "time": 15517,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "note_on",
+        "time": 15518,
+        "channel": 0,
+        "note": 67,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 15533,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "control_change",
+        "time": 15556,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 15571,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 15587,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 15601,
+        "channel": 0,
+        "control": 64,
+        "value": 70
+      },
+      {
+        "type": "control_change",
+        "time": 15617,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 15632,
+        "channel": 0,
+        "control": 64,
+        "value": 72
+      },
+      {
+        "type": "control_change",
+        "time": 15647,
+        "channel": 0,
+        "control": 64,
+        "value": 73
+      },
+      {
+        "type": "control_change",
+        "time": 15663,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 15677,
+        "channel": 0,
+        "control": 64,
+        "value": 78
+      },
+      {
+        "type": "control_change",
+        "time": 15693,
+        "channel": 0,
+        "control": 64,
+        "value": 80
+      },
+      {
+        "type": "control_change",
+        "time": 15708,
+        "channel": 0,
+        "control": 64,
+        "value": 81
+      },
+      {
+        "type": "control_change",
+        "time": 15768,
+        "channel": 0,
+        "control": 64,
+        "value": 80
+      },
+      {
+        "type": "control_change",
+        "time": 15784,
+        "channel": 0,
+        "control": 64,
+        "value": 79
+      },
+      {
+        "type": "control_change",
+        "time": 15799,
+        "channel": 0,
+        "control": 64,
+        "value": 79
+      },
+      {
+        "type": "note_on",
+        "time": 15811,
+        "channel": 0,
+        "note": 67,
+        "velocity": 51
+      },
+      {
+        "type": "control_change",
+        "time": 15815,
+        "channel": 0,
+        "control": 64,
+        "value": 78
+      },
+      {
+        "type": "control_change",
+        "time": 15829,
+        "channel": 0,
+        "control": 64,
+        "value": 77
+      },
+      {
+        "type": "control_change",
+        "time": 15844,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 15860,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 15875,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 15890,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 15906,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "control_change",
+        "time": 15921,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "note_on",
+        "time": 15922,
+        "channel": 0,
+        "note": 66,
+        "velocity": 50
+      },
+      {
+        "type": "control_change",
+        "time": 15936,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 15951,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "note_on",
+        "time": 15961,
+        "channel": 0,
+        "note": 67,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 15966,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "control_change",
+        "time": 15982,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 15997,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 16011,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 16027,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 16057,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "control_change",
+        "time": 16103,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "control_change",
+        "time": 16179,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 16355,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "note_on",
+        "time": 16489,
+        "channel": 0,
+        "note": 64,
+        "velocity": 46
+      },
+      {
+        "type": "note_on",
+        "time": 16499,
+        "channel": 0,
+        "note": 66,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 16613,
+        "channel": 0,
+        "note": 66,
+        "velocity": 59
+      },
+      {
+        "type": "note_on",
+        "time": 16629,
+        "channel": 0,
+        "note": 64,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 16795,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "control_change",
+        "time": 16901,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 17055,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "note_on",
+        "time": 17116,
+        "channel": 0,
+        "note": 74,
+        "velocity": 70
+      },
+      {
+        "type": "note_on",
+        "time": 17220,
+        "channel": 0,
+        "note": 69,
+        "velocity": 80
+      },
+      {
+        "type": "note_on",
+        "time": 17235,
+        "channel": 0,
+        "note": 62,
+        "velocity": 46
+      },
+      {
+        "type": "note_on",
+        "time": 17246,
+        "channel": 0,
+        "note": 72,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 17257,
+        "channel": 0,
+        "note": 74,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 17308,
+        "channel": 0,
+        "note": 57,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 17396,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 17472,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "note_on",
+        "time": 17526,
+        "channel": 0,
+        "note": 51,
+        "velocity": 71
+      },
+      {
+        "type": "note_on",
+        "time": 17576,
+        "channel": 0,
+        "note": 50,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 17665,
+        "channel": 0,
+        "note": 72,
+        "velocity": 60
+      },
+      {
+        "type": "note_on",
+        "time": 17751,
+        "channel": 0,
+        "note": 66,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 17872,
+        "channel": 0,
+        "note": 53,
+        "velocity": 59
+      },
+      {
+        "type": "control_change",
+        "time": 17875,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "note_on",
+        "time": 17875,
+        "channel": 0,
+        "note": 67,
+        "velocity": 57
+      },
+      {
+        "type": "note_on",
+        "time": 17876,
+        "channel": 0,
+        "note": 71,
+        "velocity": 67
+      },
+      {
+        "type": "control_change",
+        "time": 17936,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "note_on",
+        "time": 17941,
+        "channel": 0,
+        "note": 72,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 17951,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "note_on",
+        "time": 17952,
+        "channel": 0,
+        "note": 51,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 17982,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "note_on",
+        "time": 18000,
+        "channel": 0,
+        "note": 69,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 18043,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "note_on",
+        "time": 18395,
+        "channel": 0,
+        "note": 72,
+        "velocity": 70
+      },
+      {
+        "type": "note_on",
+        "time": 18439,
+        "channel": 0,
+        "note": 71,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 18527,
+        "channel": 0,
+        "note": 74,
+        "velocity": 74
+      },
+      {
+        "type": "note_on",
+        "time": 18585,
+        "channel": 0,
+        "note": 72,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 18843,
+        "channel": 0,
+        "note": 59,
+        "velocity": 65
+      },
+      {
+        "type": "note_on",
+        "time": 18954,
+        "channel": 0,
+        "note": 62,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 19129,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "note_on",
+        "time": 19188,
+        "channel": 0,
+        "note": 51,
+        "velocity": 62
+      },
+      {
+        "type": "note_on",
+        "time": 19201,
+        "channel": 0,
+        "note": 55,
+        "velocity": 60
+      },
+      {
+        "type": "note_on",
+        "time": 19223,
+        "channel": 0,
+        "note": 53,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 19226,
+        "channel": 0,
+        "note": 59,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 19342,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "control_change",
+        "time": 19357,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 19373,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 19410,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 19426,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "control_change",
+        "time": 19440,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 19456,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 19471,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 19487,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 19503,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 19518,
+        "channel": 0,
+        "control": 64,
+        "value": 81
+      },
+      {
+        "type": "control_change",
+        "time": 19534,
+        "channel": 0,
+        "control": 64,
+        "value": 88
+      },
+      {
+        "type": "control_change",
+        "time": 19548,
+        "channel": 0,
+        "control": 64,
+        "value": 100
+      },
+      {
+        "type": "control_change",
+        "time": 19563,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 19608,
+        "channel": 0,
+        "note": 67,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 19755,
+        "channel": 0,
+        "note": 67,
+        "velocity": 75
+      },
+      {
+        "type": "note_on",
+        "time": 19846,
+        "channel": 0,
+        "note": 63,
+        "velocity": 60
+      },
+      {
+        "type": "control_change",
+        "time": 19853,
+        "channel": 0,
+        "control": 64,
+        "value": 92
+      },
+      {
+        "type": "note_on",
+        "time": 19855,
+        "channel": 0,
+        "note": 72,
+        "velocity": 85
+      },
+      {
+        "type": "control_change",
+        "time": 19868,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 19882,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 19898,
+        "channel": 0,
+        "control": 64,
+        "value": 42
+      },
+      {
+        "type": "note_on",
+        "time": 19909,
+        "channel": 0,
+        "note": 55,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 19912,
+        "channel": 0,
+        "note": 67,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 19913,
+        "channel": 0,
+        "control": 64,
+        "value": 20
+      },
+      {
+        "type": "control_change",
+        "time": 19928,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "note_on",
+        "time": 19930,
+        "channel": 0,
+        "note": 74,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 19944,
+        "channel": 0,
+        "control": 64,
+        "value": 9
+      },
+      {
+        "type": "control_change",
+        "time": 19958,
+        "channel": 0,
+        "control": 64,
+        "value": 26
+      },
+      {
+        "type": "control_change",
+        "time": 19974,
+        "channel": 0,
+        "control": 64,
+        "value": 43
+      },
+      {
+        "type": "control_change",
+        "time": 19989,
+        "channel": 0,
+        "control": 64,
+        "value": 54
+      },
+      {
+        "type": "control_change",
+        "time": 20003,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 20019,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 20034,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 20049,
+        "channel": 0,
+        "control": 64,
+        "value": 69
+      },
+      {
+        "type": "control_change",
+        "time": 20065,
+        "channel": 0,
+        "control": 64,
+        "value": 77
+      },
+      {
+        "type": "control_change",
+        "time": 20079,
+        "channel": 0,
+        "control": 64,
+        "value": 91
+      },
+      {
+        "type": "control_change",
+        "time": 20095,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 20423,
+        "channel": 0,
+        "note": 75,
+        "velocity": 82
+      },
+      {
+        "type": "note_on",
+        "time": 20525,
+        "channel": 0,
+        "note": 77,
+        "velocity": 88
+      },
+      {
+        "type": "control_change",
+        "time": 20528,
+        "channel": 0,
+        "control": 64,
+        "value": 104
+      },
+      {
+        "type": "note_on",
+        "time": 20530,
+        "channel": 0,
+        "note": 50,
+        "velocity": 55
+      },
+      {
+        "type": "note_on",
+        "time": 20530,
+        "channel": 0,
+        "note": 56,
+        "velocity": 71
+      },
+      {
+        "type": "control_change",
+        "time": 20544,
+        "channel": 0,
+        "control": 64,
+        "value": 73
+      },
+      {
+        "type": "note_on",
+        "time": 20557,
+        "channel": 0,
+        "note": 51,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 20557,
+        "channel": 0,
+        "note": 75,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 20559,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 20575,
+        "channel": 0,
+        "control": 64,
+        "value": 28
+      },
+      {
+        "type": "control_change",
+        "time": 20590,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "note_on",
+        "time": 20639,
+        "channel": 0,
+        "note": 63,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 20697,
+        "channel": 0,
+        "control": 64,
+        "value": 21
+      },
+      {
+        "type": "control_change",
+        "time": 20712,
+        "channel": 0,
+        "control": 64,
+        "value": 42
+      },
+      {
+        "type": "control_change",
+        "time": 20726,
+        "channel": 0,
+        "control": 64,
+        "value": 48
+      },
+      {
+        "type": "control_change",
+        "time": 20742,
+        "channel": 0,
+        "control": 64,
+        "value": 49
+      },
+      {
+        "type": "control_change",
+        "time": 20757,
+        "channel": 0,
+        "control": 64,
+        "value": 52
+      },
+      {
+        "type": "control_change",
+        "time": 20773,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 20788,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 20802,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 20818,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 20833,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 20847,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 20863,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 20878,
+        "channel": 0,
+        "control": 64,
+        "value": 83
+      },
+      {
+        "type": "control_change",
+        "time": 20894,
+        "channel": 0,
+        "control": 64,
+        "value": 92
+      },
+      {
+        "type": "control_change",
+        "time": 20909,
+        "channel": 0,
+        "control": 64,
+        "value": 110
+      },
+      {
+        "type": "note_on",
+        "time": 20920,
+        "channel": 0,
+        "note": 72,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 20931,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 21122,
+        "channel": 0,
+        "note": 72,
+        "velocity": 70
+      },
+      {
+        "type": "control_change",
+        "time": 21206,
+        "channel": 0,
+        "control": 64,
+        "value": 110
+      },
+      {
+        "type": "control_change",
+        "time": 21222,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "note_on",
+        "time": 21227,
+        "channel": 0,
+        "note": 71,
+        "velocity": 72
+      },
+      {
+        "type": "control_change",
+        "time": 21236,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "note_on",
+        "time": 21238,
+        "channel": 0,
+        "note": 53,
+        "velocity": 50
+      },
+      {
+        "type": "control_change",
+        "time": 21251,
+        "channel": 0,
+        "control": 64,
+        "value": 34
+      },
+      {
+        "type": "note_on",
+        "time": 21260,
+        "channel": 0,
+        "note": 72,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 21267,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "note_on",
+        "time": 21282,
+        "channel": 0,
+        "note": 56,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 21791,
+        "channel": 0,
+        "note": 69,
+        "velocity": 59
+      },
+      {
+        "type": "note_on",
+        "time": 21827,
+        "channel": 0,
+        "note": 71,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 21898,
+        "channel": 0,
+        "note": 71,
+        "velocity": 68
+      },
+      {
+        "type": "note_on",
+        "time": 21923,
+        "channel": 0,
+        "note": 69,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 21931,
+        "channel": 0,
+        "note": 55,
+        "velocity": 51
+      },
+      {
+        "type": "note_on",
+        "time": 21948,
+        "channel": 0,
+        "note": 53,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 22093,
+        "channel": 0,
+        "control": 64,
+        "value": 45
+      },
+      {
+        "type": "control_change",
+        "time": 22109,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 22123,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "note_on",
+        "time": 22126,
+        "channel": 0,
+        "note": 77,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 22138,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 22154,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 22169,
+        "channel": 0,
+        "control": 64,
+        "value": 95
+      },
+      {
+        "type": "control_change",
+        "time": 22185,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 22214,
+        "channel": 0,
+        "note": 50,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 22514,
+        "channel": 0,
+        "note": 79,
+        "velocity": 90
+      },
+      {
+        "type": "note_on",
+        "time": 22601,
+        "channel": 0,
+        "note": 74,
+        "velocity": 89
+      },
+      {
+        "type": "control_change",
+        "time": 22602,
+        "channel": 0,
+        "control": 64,
+        "value": 77
+      },
+      {
+        "type": "note_on",
+        "time": 22604,
+        "channel": 0,
+        "note": 43,
+        "velocity": 60
+      },
+      {
+        "type": "control_change",
+        "time": 22616,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 22632,
+        "channel": 0,
+        "control": 64,
+        "value": 23
+      },
+      {
+        "type": "note_on",
+        "time": 22640,
+        "channel": 0,
+        "note": 79,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 22647,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "control_change",
+        "time": 22708,
+        "channel": 0,
+        "control": 64,
+        "value": 28
+      },
+      {
+        "type": "control_change",
+        "time": 22723,
+        "channel": 0,
+        "control": 64,
+        "value": 49
+      },
+      {
+        "type": "control_change",
+        "time": 22737,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 22753,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 22769,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 22785,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 22800,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 22815,
+        "channel": 0,
+        "control": 64,
+        "value": 80
+      },
+      {
+        "type": "control_change",
+        "time": 22831,
+        "channel": 0,
+        "control": 64,
+        "value": 94
+      },
+      {
+        "type": "control_change",
+        "time": 22845,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 23207,
+        "channel": 0,
+        "note": 77,
+        "velocity": 86
+      },
+      {
+        "type": "control_change",
+        "time": 23293,
+        "channel": 0,
+        "control": 64,
+        "value": 80
+      },
+      {
+        "type": "control_change",
+        "time": 23308,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "note_on",
+        "time": 23308,
+        "channel": 0,
+        "note": 48,
+        "velocity": 67
+      },
+      {
+        "type": "note_on",
+        "time": 23316,
+        "channel": 0,
+        "note": 75,
+        "velocity": 77
+      },
+      {
+        "type": "control_change",
+        "time": 23323,
+        "channel": 0,
+        "control": 64,
+        "value": 33
+      },
+      {
+        "type": "control_change",
+        "time": 23338,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "note_on",
+        "time": 23343,
+        "channel": 0,
+        "note": 77,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 23360,
+        "channel": 0,
+        "note": 74,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 23389,
+        "channel": 0,
+        "note": 43,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 23548,
+        "channel": 0,
+        "note": 71,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 23957,
+        "channel": 0,
+        "note": 72,
+        "velocity": 67
+      },
+      {
+        "type": "note_on",
+        "time": 24061,
+        "channel": 0,
+        "note": 67,
+        "velocity": 64
+      },
+      {
+        "type": "note_on",
+        "time": 24074,
+        "channel": 0,
+        "note": 72,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 24364,
+        "channel": 0,
+        "control": 64,
+        "value": 12
+      },
+      {
+        "type": "control_change",
+        "time": 24487,
+        "channel": 0,
+        "control": 64,
+        "value": 13
+      },
+      {
+        "type": "control_change",
+        "time": 24503,
+        "channel": 0,
+        "control": 64,
+        "value": 17
+      },
+      {
+        "type": "control_change",
+        "time": 24532,
+        "channel": 0,
+        "control": 64,
+        "value": 18
+      },
+      {
+        "type": "control_change",
+        "time": 24563,
+        "channel": 0,
+        "control": 64,
+        "value": 21
+      },
+      {
+        "type": "control_change",
+        "time": 24577,
+        "channel": 0,
+        "control": 64,
+        "value": 24
+      },
+      {
+        "type": "control_change",
+        "time": 24594,
+        "channel": 0,
+        "control": 64,
+        "value": 25
+      },
+      {
+        "type": "note_on",
+        "time": 24629,
+        "channel": 0,
+        "note": 70,
+        "velocity": 68
+      },
+      {
+        "type": "note_on",
+        "time": 24706,
+        "channel": 0,
+        "note": 75,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 24718,
+        "channel": 0,
+        "note": 68,
+        "velocity": 81
+      },
+      {
+        "type": "note_on",
+        "time": 24743,
+        "channel": 0,
+        "note": 67,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 24781,
+        "channel": 0,
+        "note": 70,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 25351,
+        "channel": 0,
+        "note": 63,
+        "velocity": 62
+      },
+      {
+        "type": "note_on",
+        "time": 25411,
+        "channel": 0,
+        "note": 55,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 25440,
+        "channel": 0,
+        "note": 62,
+        "velocity": 58
+      },
+      {
+        "type": "note_on",
+        "time": 25461,
+        "channel": 0,
+        "note": 63,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 25689,
+        "channel": 0,
+        "control": 64,
+        "value": 25
+      },
+      {
+        "type": "control_change",
+        "time": 25780,
+        "channel": 0,
+        "control": 64,
+        "value": 26
+      },
+      {
+        "type": "note_on",
+        "time": 26075,
+        "channel": 0,
+        "note": 65,
+        "velocity": 50
+      },
+      {
+        "type": "note_on",
+        "time": 26170,
+        "channel": 0,
+        "note": 62,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 26176,
+        "channel": 0,
+        "control": 64,
+        "value": 27
+      },
+      {
+        "type": "control_change",
+        "time": 26191,
+        "channel": 0,
+        "control": 64,
+        "value": 28
+      },
+      {
+        "type": "note_on",
+        "time": 26192,
+        "channel": 0,
+        "note": 59,
+        "velocity": 51
+      },
+      {
+        "type": "control_change",
+        "time": 26237,
+        "channel": 0,
+        "control": 64,
+        "value": 30
+      },
+      {
+        "type": "note_on",
+        "time": 26250,
+        "channel": 0,
+        "note": 65,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 26252,
+        "channel": 0,
+        "control": 64,
+        "value": 35
+      },
+      {
+        "type": "control_change",
+        "time": 26267,
+        "channel": 0,
+        "control": 64,
+        "value": 40
+      },
+      {
+        "type": "control_change",
+        "time": 26282,
+        "channel": 0,
+        "control": 64,
+        "value": 43
+      },
+      {
+        "type": "control_change",
+        "time": 26305,
+        "channel": 0,
+        "control": 64,
+        "value": 44
+      },
+      {
+        "type": "control_change",
+        "time": 26320,
+        "channel": 0,
+        "control": 64,
+        "value": 45
+      },
+      {
+        "type": "control_change",
+        "time": 26335,
+        "channel": 0,
+        "control": 64,
+        "value": 48
+      },
+      {
+        "type": "control_change",
+        "time": 26351,
+        "channel": 0,
+        "control": 64,
+        "value": 53
+      },
+      {
+        "type": "control_change",
+        "time": 26366,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "control_change",
+        "time": 26381,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 26396,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "control_change",
+        "time": 26411,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 26427,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 26442,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "control_change",
+        "time": 26457,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 26473,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 26487,
+        "channel": 0,
+        "control": 64,
+        "value": 69
+      },
+      {
+        "type": "control_change",
+        "time": 26503,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 26518,
+        "channel": 0,
+        "control": 64,
+        "value": 73
+      },
+      {
+        "type": "control_change",
+        "time": 26533,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 26549,
+        "channel": 0,
+        "control": 64,
+        "value": 77
+      },
+      {
+        "type": "control_change",
+        "time": 26563,
+        "channel": 0,
+        "control": 64,
+        "value": 80
+      },
+      {
+        "type": "control_change",
+        "time": 26578,
+        "channel": 0,
+        "control": 64,
+        "value": 85
+      },
+      {
+        "type": "control_change",
+        "time": 26594,
+        "channel": 0,
+        "control": 64,
+        "value": 94
+      },
+      {
+        "type": "note_on",
+        "time": 26606,
+        "channel": 0,
+        "note": 68,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 26608,
+        "channel": 0,
+        "control": 64,
+        "value": 114
+      },
+      {
+        "type": "control_change",
+        "time": 26624,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 26851,
+        "channel": 0,
+        "note": 68,
+        "velocity": 58
+      },
+      {
+        "type": "control_change",
+        "time": 26883,
+        "channel": 0,
+        "control": 64,
+        "value": 101
+      },
+      {
+        "type": "control_change",
+        "time": 26898,
+        "channel": 0,
+        "control": 64,
+        "value": 84
+      },
+      {
+        "type": "control_change",
+        "time": 26913,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 26928,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "note_on",
+        "time": 26935,
+        "channel": 0,
+        "note": 67,
+        "velocity": 59
+      },
+      {
+        "type": "control_change",
+        "time": 26944,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "control_change",
+        "time": 26959,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 26974,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "control_change",
+        "time": 26990,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "note_on",
+        "time": 26997,
+        "channel": 0,
+        "note": 68,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 27005,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 27021,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 27035,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "control_change",
+        "time": 27050,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "control_change",
+        "time": 27088,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 27104,
+        "channel": 0,
+        "control": 64,
+        "value": 55
+      },
+      {
+        "type": "control_change",
+        "time": 27118,
+        "channel": 0,
+        "control": 64,
+        "value": 53
+      },
+      {
+        "type": "control_change",
+        "time": 27194,
+        "channel": 0,
+        "control": 64,
+        "value": 52
+      },
+      {
+        "type": "control_change",
+        "time": 27209,
+        "channel": 0,
+        "control": 64,
+        "value": 52
+      },
+      {
+        "type": "control_change",
+        "time": 27483,
+        "channel": 0,
+        "control": 64,
+        "value": 52
+      },
+      {
+        "type": "note_on",
+        "time": 27593,
+        "channel": 0,
+        "note": 65,
+        "velocity": 58
+      },
+      {
+        "type": "control_change",
+        "time": 27650,
+        "channel": 0,
+        "control": 64,
+        "value": 53
+      },
+      {
+        "type": "note_on",
+        "time": 27670,
+        "channel": 0,
+        "note": 67,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 27695,
+        "channel": 0,
+        "note": 74,
+        "velocity": 65
+      },
+      {
+        "type": "note_on",
+        "time": 27733,
+        "channel": 0,
+        "note": 65,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 28266,
+        "channel": 0,
+        "control": 64,
+        "value": 53
+      },
+      {
+        "type": "note_on",
+        "time": 28298,
+        "channel": 0,
+        "note": 65,
+        "velocity": 56
+      },
+      {
+        "type": "control_change",
+        "time": 28342,
+        "channel": 0,
+        "control": 64,
+        "value": 54
+      },
+      {
+        "type": "note_on",
+        "time": 28409,
+        "channel": 0,
+        "note": 63,
+        "velocity": 62
+      },
+      {
+        "type": "control_change",
+        "time": 28417,
+        "channel": 0,
+        "control": 64,
+        "value": 54
+      },
+      {
+        "type": "note_on",
+        "time": 28462,
+        "channel": 0,
+        "note": 65,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 28479,
+        "channel": 0,
+        "control": 64,
+        "value": 55
+      },
+      {
+        "type": "control_change",
+        "time": 28495,
+        "channel": 0,
+        "control": 64,
+        "value": 55
+      },
+      {
+        "type": "control_change",
+        "time": 28511,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 28541,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 28556,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 28571,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 28587,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 28609,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 28640,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "control_change",
+        "time": 28655,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 28671,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 28685,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 28701,
+        "channel": 0,
+        "control": 64,
+        "value": 69
+      },
+      {
+        "type": "note_on",
+        "time": 28715,
+        "channel": 0,
+        "note": 48,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 28716,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 28730,
+        "channel": 0,
+        "control": 64,
+        "value": 75
+      },
+      {
+        "type": "control_change",
+        "time": 28746,
+        "channel": 0,
+        "control": 64,
+        "value": 84
+      },
+      {
+        "type": "control_change",
+        "time": 28761,
+        "channel": 0,
+        "control": 64,
+        "value": 101
+      },
+      {
+        "type": "control_change",
+        "time": 28776,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 28778,
+        "channel": 0,
+        "note": 59,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 29023,
+        "channel": 0,
+        "note": 62,
+        "velocity": 53
+      },
+      {
+        "type": "note_on",
+        "time": 29052,
+        "channel": 0,
+        "note": 63,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 29117,
+        "channel": 0,
+        "note": 62,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 29157,
+        "channel": 0,
+        "note": 63,
+        "velocity": 59
+      },
+      {
+        "type": "note_on",
+        "time": 29168,
+        "channel": 0,
+        "note": 60,
+        "velocity": 51
+      },
+      {
+        "type": "control_change",
+        "time": 29171,
+        "channel": 0,
+        "control": 64,
+        "value": 92
+      },
+      {
+        "type": "control_change",
+        "time": 29187,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 29202,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 29216,
+        "channel": 0,
+        "control": 64,
+        "value": 50
+      },
+      {
+        "type": "control_change",
+        "time": 29232,
+        "channel": 0,
+        "control": 64,
+        "value": 44
+      },
+      {
+        "type": "control_change",
+        "time": 29247,
+        "channel": 0,
+        "control": 64,
+        "value": 40
+      },
+      {
+        "type": "control_change",
+        "time": 29262,
+        "channel": 0,
+        "control": 64,
+        "value": 40
+      },
+      {
+        "type": "control_change",
+        "time": 29292,
+        "channel": 0,
+        "control": 64,
+        "value": 43
+      },
+      {
+        "type": "control_change",
+        "time": 29308,
+        "channel": 0,
+        "control": 64,
+        "value": 47
+      },
+      {
+        "type": "control_change",
+        "time": 29324,
+        "channel": 0,
+        "control": 64,
+        "value": 50
+      },
+      {
+        "type": "control_change",
+        "time": 29339,
+        "channel": 0,
+        "control": 64,
+        "value": 52
+      },
+      {
+        "type": "control_change",
+        "time": 29355,
+        "channel": 0,
+        "control": 64,
+        "value": 54
+      },
+      {
+        "type": "control_change",
+        "time": 29377,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "control_change",
+        "time": 29393,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 29408,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "control_change",
+        "time": 29423,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "control_change",
+        "time": 29438,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 29453,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 29469,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 29484,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 29499,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 29515,
+        "channel": 0,
+        "control": 64,
+        "value": 68
+      },
+      {
+        "type": "control_change",
+        "time": 29529,
+        "channel": 0,
+        "control": 64,
+        "value": 69
+      },
+      {
+        "type": "control_change",
+        "time": 29545,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 29560,
+        "channel": 0,
+        "control": 64,
+        "value": 74
+      },
+      {
+        "type": "control_change",
+        "time": 29574,
+        "channel": 0,
+        "control": 64,
+        "value": 78
+      },
+      {
+        "type": "control_change",
+        "time": 29590,
+        "channel": 0,
+        "control": 64,
+        "value": 80
+      },
+      {
+        "type": "control_change",
+        "time": 29605,
+        "channel": 0,
+        "control": 64,
+        "value": 82
+      },
+      {
+        "type": "control_change",
+        "time": 29621,
+        "channel": 0,
+        "control": 64,
+        "value": 85
+      },
+      {
+        "type": "control_change",
+        "time": 29636,
+        "channel": 0,
+        "control": 64,
+        "value": 90
+      },
+      {
+        "type": "control_change",
+        "time": 29650,
+        "channel": 0,
+        "control": 64,
+        "value": 94
+      },
+      {
+        "type": "control_change",
+        "time": 29666,
+        "channel": 0,
+        "control": 64,
+        "value": 102
+      },
+      {
+        "type": "control_change",
+        "time": 29681,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 29759,
+        "channel": 0,
+        "note": 79,
+        "velocity": 66
+      },
+      {
+        "type": "note_on",
+        "time": 29770,
+        "channel": 0,
+        "note": 74,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 29862,
+        "channel": 0,
+        "note": 79,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 29864,
+        "channel": 0,
+        "control": 64,
+        "value": 86
+      },
+      {
+        "type": "note_on",
+        "time": 29869,
+        "channel": 0,
+        "note": 74,
+        "velocity": 76
+      },
+      {
+        "type": "note_on",
+        "time": 29870,
+        "channel": 0,
+        "note": 65,
+        "velocity": 69
+      },
+      {
+        "type": "control_change",
+        "time": 29879,
+        "channel": 0,
+        "control": 64,
+        "value": 69
+      },
+      {
+        "type": "note_on",
+        "time": 29885,
+        "channel": 0,
+        "note": 71,
+        "velocity": 64
+      },
+      {
+        "type": "control_change",
+        "time": 29894,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "note_on",
+        "time": 29897,
+        "channel": 0,
+        "note": 63,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 29909,
+        "channel": 0,
+        "control": 64,
+        "value": 53
+      },
+      {
+        "type": "control_change",
+        "time": 29924,
+        "channel": 0,
+        "control": 64,
+        "value": 49
+      },
+      {
+        "type": "control_change",
+        "time": 29939,
+        "channel": 0,
+        "control": 64,
+        "value": 46
+      },
+      {
+        "type": "control_change",
+        "time": 29955,
+        "channel": 0,
+        "control": 64,
+        "value": 45
+      },
+      {
+        "type": "control_change",
+        "time": 30046,
+        "channel": 0,
+        "control": 64,
+        "value": 47
+      },
+      {
+        "type": "control_change",
+        "time": 30061,
+        "channel": 0,
+        "control": 64,
+        "value": 51
+      },
+      {
+        "type": "control_change",
+        "time": 30076,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 30091,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 30145,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 30160,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 30175,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "control_change",
+        "time": 30191,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 30222,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 30236,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 30251,
+        "channel": 0,
+        "control": 64,
+        "value": 70
+      },
+      {
+        "type": "control_change",
+        "time": 30267,
+        "channel": 0,
+        "control": 64,
+        "value": 73
+      },
+      {
+        "type": "control_change",
+        "time": 30282,
+        "channel": 0,
+        "control": 64,
+        "value": 78
+      },
+      {
+        "type": "control_change",
+        "time": 30297,
+        "channel": 0,
+        "control": 64,
+        "value": 83
+      },
+      {
+        "type": "control_change",
+        "time": 30313,
+        "channel": 0,
+        "control": 64,
+        "value": 91
+      },
+      {
+        "type": "control_change",
+        "time": 30328,
+        "channel": 0,
+        "control": 64,
+        "value": 100
+      },
+      {
+        "type": "control_change",
+        "time": 30343,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 30496,
+        "channel": 0,
+        "note": 77,
+        "velocity": 65
+      },
+      {
+        "type": "note_on",
+        "time": 30501,
+        "channel": 0,
+        "note": 74,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 30586,
+        "channel": 0,
+        "control": 64,
+        "value": 85
+      },
+      {
+        "type": "note_on",
+        "time": 30587,
+        "channel": 0,
+        "note": 67,
+        "velocity": 62
+      },
+      {
+        "type": "note_on",
+        "time": 30589,
+        "channel": 0,
+        "note": 75,
+        "velocity": 80
+      },
+      {
+        "type": "note_on",
+        "time": 30592,
+        "channel": 0,
+        "note": 71,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 30595,
+        "channel": 0,
+        "note": 65,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 30597,
+        "channel": 0,
+        "note": 77,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 30601,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "note_on",
+        "time": 30601,
+        "channel": 0,
+        "note": 72,
+        "velocity": 66
+      },
+      {
+        "type": "control_change",
+        "time": 30616,
+        "channel": 0,
+        "control": 64,
+        "value": 50
+      },
+      {
+        "type": "control_change",
+        "time": 30631,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "control_change",
+        "time": 30707,
+        "channel": 0,
+        "control": 64,
+        "value": 30
+      },
+      {
+        "type": "control_change",
+        "time": 30722,
+        "channel": 0,
+        "control": 64,
+        "value": 41
+      },
+      {
+        "type": "control_change",
+        "time": 30737,
+        "channel": 0,
+        "control": 64,
+        "value": 53
+      },
+      {
+        "type": "control_change",
+        "time": 30753,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 30768,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 30784,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "control_change",
+        "time": 30799,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 30814,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "note_on",
+        "time": 30824,
+        "channel": 0,
+        "note": 67,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 30829,
+        "channel": 0,
+        "control": 64,
+        "value": 74
+      },
+      {
+        "type": "control_change",
+        "time": 30844,
+        "channel": 0,
+        "control": 64,
+        "value": 87
+      },
+      {
+        "type": "control_change",
+        "time": 30859,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 30880,
+        "channel": 0,
+        "note": 60,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 31229,
+        "channel": 0,
+        "note": 58,
+        "velocity": 59
+      },
+      {
+        "type": "control_change",
+        "time": 31324,
+        "channel": 0,
+        "control": 64,
+        "value": 110
+      },
+      {
+        "type": "note_on",
+        "time": 31325,
+        "channel": 0,
+        "note": 57,
+        "velocity": 58
+      },
+      {
+        "type": "note_on",
+        "time": 31331,
+        "channel": 0,
+        "note": 66,
+        "velocity": 74
+      },
+      {
+        "type": "control_change",
+        "time": 31338,
+        "channel": 0,
+        "control": 64,
+        "value": 77
+      },
+      {
+        "type": "note_on",
+        "time": 31352,
+        "channel": 0,
+        "note": 58,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 31354,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 31369,
+        "channel": 0,
+        "control": 64,
+        "value": 45
+      },
+      {
+        "type": "control_change",
+        "time": 31385,
+        "channel": 0,
+        "control": 64,
+        "value": 26
+      },
+      {
+        "type": "control_change",
+        "time": 31399,
+        "channel": 0,
+        "control": 64,
+        "value": 19
+      },
+      {
+        "type": "control_change",
+        "time": 31430,
+        "channel": 0,
+        "control": 64,
+        "value": 32
+      },
+      {
+        "type": "control_change",
+        "time": 31445,
+        "channel": 0,
+        "control": 64,
+        "value": 46
+      },
+      {
+        "type": "control_change",
+        "time": 31461,
+        "channel": 0,
+        "control": 64,
+        "value": 51
+      },
+      {
+        "type": "control_change",
+        "time": 31490,
+        "channel": 0,
+        "control": 64,
+        "value": 54
+      },
+      {
+        "type": "control_change",
+        "time": 31505,
+        "channel": 0,
+        "control": 64,
+        "value": 59
+      },
+      {
+        "type": "control_change",
+        "time": 31520,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 31535,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 31551,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 31566,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 31582,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 31596,
+        "channel": 0,
+        "control": 64,
+        "value": 77
+      },
+      {
+        "type": "control_change",
+        "time": 31611,
+        "channel": 0,
+        "control": 64,
+        "value": 87
+      },
+      {
+        "type": "control_change",
+        "time": 31627,
+        "channel": 0,
+        "control": 64,
+        "value": 107
+      },
+      {
+        "type": "control_change",
+        "time": 31642,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 31816,
+        "channel": 0,
+        "note": 66,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 31917,
+        "channel": 0,
+        "note": 67,
+        "velocity": 70
+      },
+      {
+        "type": "note_on",
+        "time": 31927,
+        "channel": 0,
+        "note": 60,
+        "velocity": 55
+      },
+      {
+        "type": "note_on",
+        "time": 31961,
+        "channel": 0,
+        "note": 67,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 32034,
+        "channel": 0,
+        "note": 69,
+        "velocity": 68
+      },
+      {
+        "type": "control_change",
+        "time": 32045,
+        "channel": 0,
+        "control": 64,
+        "value": 87
+      },
+      {
+        "type": "note_on",
+        "time": 32057,
+        "channel": 0,
+        "note": 54,
+        "velocity": 57
+      },
+      {
+        "type": "control_change",
+        "time": 32061,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 32076,
+        "channel": 0,
+        "control": 64,
+        "value": 49
+      },
+      {
+        "type": "note_on",
+        "time": 32089,
+        "channel": 0,
+        "note": 60,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 32091,
+        "channel": 0,
+        "control": 64,
+        "value": 23
+      },
+      {
+        "type": "control_change",
+        "time": 32106,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "note_on",
+        "time": 32147,
+        "channel": 0,
+        "note": 57,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 32167,
+        "channel": 0,
+        "control": 64,
+        "value": 22
+      },
+      {
+        "type": "control_change",
+        "time": 32182,
+        "channel": 0,
+        "control": 64,
+        "value": 40
+      },
+      {
+        "type": "control_change",
+        "time": 32197,
+        "channel": 0,
+        "control": 64,
+        "value": 48
+      },
+      {
+        "type": "control_change",
+        "time": 32212,
+        "channel": 0,
+        "control": 64,
+        "value": 50
+      },
+      {
+        "type": "control_change",
+        "time": 32228,
+        "channel": 0,
+        "control": 64,
+        "value": 52
+      },
+      {
+        "type": "control_change",
+        "time": 32242,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 32257,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "note_on",
+        "time": 32258,
+        "channel": 0,
+        "note": 72,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 32274,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 32289,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 32305,
+        "channel": 0,
+        "control": 64,
+        "value": 76
+      },
+      {
+        "type": "control_change",
+        "time": 32319,
+        "channel": 0,
+        "control": 64,
+        "value": 84
+      },
+      {
+        "type": "control_change",
+        "time": 32334,
+        "channel": 0,
+        "control": 64,
+        "value": 104
+      },
+      {
+        "type": "control_change",
+        "time": 32350,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 32369,
+        "channel": 0,
+        "note": 75,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 32612,
+        "channel": 0,
+        "note": 75,
+        "velocity": 77
+      },
+      {
+        "type": "note_on",
+        "time": 32699,
+        "channel": 0,
+        "note": 57,
+        "velocity": 57
+      },
+      {
+        "type": "note_on",
+        "time": 32701,
+        "channel": 0,
+        "note": 74,
+        "velocity": 81
+      },
+      {
+        "type": "control_change",
+        "time": 32708,
+        "channel": 0,
+        "control": 64,
+        "value": 116
+      },
+      {
+        "type": "control_change",
+        "time": 32723,
+        "channel": 0,
+        "control": 64,
+        "value": 73
+      },
+      {
+        "type": "control_change",
+        "time": 32738,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "control_change",
+        "time": 32753,
+        "channel": 0,
+        "control": 64,
+        "value": 30
+      },
+      {
+        "type": "note_on",
+        "time": 32761,
+        "channel": 0,
+        "note": 75,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 32768,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "control_change",
+        "time": 32829,
+        "channel": 0,
+        "control": 64,
+        "value": 37
+      },
+      {
+        "type": "control_change",
+        "time": 32844,
+        "channel": 0,
+        "control": 64,
+        "value": 43
+      },
+      {
+        "type": "control_change",
+        "time": 32859,
+        "channel": 0,
+        "control": 64,
+        "value": 44
+      },
+      {
+        "type": "control_change",
+        "time": 32875,
+        "channel": 0,
+        "control": 64,
+        "value": 49
+      },
+      {
+        "type": "control_change",
+        "time": 32877,
+        "channel": 0,
+        "control": 64,
+        "value": 56
+      },
+      {
+        "type": "control_change",
+        "time": 32892,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "control_change",
+        "time": 32908,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 32923,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 32937,
+        "channel": 0,
+        "control": 64,
+        "value": 70
+      },
+      {
+        "type": "control_change",
+        "time": 32953,
+        "channel": 0,
+        "control": 64,
+        "value": 76
+      },
+      {
+        "type": "control_change",
+        "time": 32968,
+        "channel": 0,
+        "control": 64,
+        "value": 86
+      },
+      {
+        "type": "control_change",
+        "time": 32983,
+        "channel": 0,
+        "control": 64,
+        "value": 107
+      },
+      {
+        "type": "control_change",
+        "time": 32998,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 33096,
+        "channel": 0,
+        "note": 74,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 33270,
+        "channel": 0,
+        "note": 72,
+        "velocity": 76
+      },
+      {
+        "type": "note_on",
+        "time": 33366,
+        "channel": 0,
+        "note": 81,
+        "velocity": 85
+      },
+      {
+        "type": "control_change",
+        "time": 33369,
+        "channel": 0,
+        "control": 64,
+        "value": 84
+      },
+      {
+        "type": "note_on",
+        "time": 33377,
+        "channel": 0,
+        "note": 72,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 33385,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 33401,
+        "channel": 0,
+        "control": 64,
+        "value": 38
+      },
+      {
+        "type": "control_change",
+        "time": 33416,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "control_change",
+        "time": 33553,
+        "channel": 0,
+        "control": 64,
+        "value": 43
+      },
+      {
+        "type": "control_change",
+        "time": 33568,
+        "channel": 0,
+        "control": 64,
+        "value": 58
+      },
+      {
+        "type": "control_change",
+        "time": 33583,
+        "channel": 0,
+        "control": 64,
+        "value": 62
+      },
+      {
+        "type": "control_change",
+        "time": 33598,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 33613,
+        "channel": 0,
+        "control": 64,
+        "value": 69
+      },
+      {
+        "type": "control_change",
+        "time": 33629,
+        "channel": 0,
+        "control": 64,
+        "value": 76
+      },
+      {
+        "type": "control_change",
+        "time": 33644,
+        "channel": 0,
+        "control": 64,
+        "value": 86
+      },
+      {
+        "type": "control_change",
+        "time": 33659,
+        "channel": 0,
+        "control": 64,
+        "value": 102
+      },
+      {
+        "type": "note_on",
+        "time": 33669,
+        "channel": 0,
+        "note": 69,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 33675,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 33993,
+        "channel": 0,
+        "note": 72,
+        "velocity": 60
+      },
+      {
+        "type": "note_on",
+        "time": 34077,
+        "channel": 0,
+        "note": 62,
+        "velocity": 44
+      },
+      {
+        "type": "note_on",
+        "time": 34086,
+        "channel": 0,
+        "note": 70,
+        "velocity": 58
+      },
+      {
+        "type": "control_change",
+        "time": 34091,
+        "channel": 0,
+        "control": 64,
+        "value": 80
+      },
+      {
+        "type": "control_change",
+        "time": 34107,
+        "channel": 0,
+        "control": 64,
+        "value": 64
+      },
+      {
+        "type": "note_on",
+        "time": 34110,
+        "channel": 0,
+        "note": 57,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 34121,
+        "channel": 0,
+        "control": 64,
+        "value": 52
+      },
+      {
+        "type": "note_on",
+        "time": 34125,
+        "channel": 0,
+        "note": 72,
+        "velocity": 0
+      },
+      {
+        "type": "control_change",
+        "time": 34136,
+        "channel": 0,
+        "control": 64,
+        "value": 33
+      },
+      {
+        "type": "control_change",
+        "time": 34152,
+        "channel": 0,
+        "control": 64,
+        "value": 0
+      },
+      {
+        "type": "control_change",
+        "time": 34229,
+        "channel": 0,
+        "control": 64,
+        "value": 30
+      },
+      {
+        "type": "control_change",
+        "time": 34244,
+        "channel": 0,
+        "control": 64,
+        "value": 33
+      },
+      {
+        "type": "control_change",
+        "time": 34259,
+        "channel": 0,
+        "control": 64,
+        "value": 36
+      },
+      {
+        "type": "control_change",
+        "time": 34274,
+        "channel": 0,
+        "control": 64,
+        "value": 47
+      },
+      {
+        "type": "control_change",
+        "time": 34289,
+        "channel": 0,
+        "control": 64,
+        "value": 57
+      },
+      {
+        "type": "control_change",
+        "time": 34305,
+        "channel": 0,
+        "control": 64,
+        "value": 60
+      },
+      {
+        "type": "control_change",
+        "time": 34320,
+        "channel": 0,
+        "control": 64,
+        "value": 61
+      },
+      {
+        "type": "control_change",
+        "time": 34351,
+        "channel": 0,
+        "control": 64,
+        "value": 63
+      },
+      {
+        "type": "control_change",
+        "time": 34366,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 34380,
+        "channel": 0,
+        "control": 64,
+        "value": 65
+      },
+      {
+        "type": "control_change",
+        "time": 34411,
+        "channel": 0,
+        "control": 64,
+        "value": 66
+      },
+      {
+        "type": "control_change",
+        "time": 34427,
+        "channel": 0,
+        "control": 64,
+        "value": 67
+      },
+      {
+        "type": "control_change",
+        "time": 34442,
+        "channel": 0,
+        "control": 64,
+        "value": 69
+      },
+      {
+        "type": "control_change",
+        "time": 34457,
+        "channel": 0,
+        "control": 64,
+        "value": 71
+      },
+      {
+        "type": "control_change",
+        "time": 34472,
+        "channel": 0,
+        "control": 64,
+        "value": 74
+      },
+      {
+        "type": "control_change",
+        "time": 34487,
+        "channel": 0,
+        "control": 64,
+        "value": 76
+      },
+      {
+        "type": "control_change",
+        "time": 34503,
+        "channel": 0,
+        "control": 64,
+        "value": 80
+      },
+      {
+        "type": "control_change",
+        "time": 34518,
+        "channel": 0,
+        "control": 64,
+        "value": 84
+      },
+      {
+        "type": "control_change",
+        "time": 34533,
+        "channel": 0,
+        "control": 64,
+        "value": 89
+      },
+      {
+        "type": "control_change",
+        "time": 34548,
+        "channel": 0,
+        "control": 64,
+        "value": 96
+      },
+      {
+        "type": "control_change",
+        "time": 34563,
+        "channel": 0,
+        "control": 64,
+        "value": 111
+      },
+      {
+        "type": "control_change",
+        "time": 34578,
+        "channel": 0,
+        "control": 64,
+        "value": 127
+      },
+      {
+        "type": "note_on",
+        "time": 34690,
+        "channel": 0,
+        "note": 54,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 34690,
+        "channel": 0,
+        "note": 62,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 34690,
+        "channel": 0,
+        "note": 70,
+        "velocity": 0
+      },
+      {
+        "type": "note_on",
+        "time": 34690,
+        "channel": 0,
+        "note": 81,
+        "velocity": 0
+      }
+    ]
+  ]
+}
