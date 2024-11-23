@@ -18,11 +18,11 @@ The model uses a subset of midi files from the MASTRO dataset converted into JSO
 
 ## Requirements
 
-pip install torch
-pip install transformers
-pip install tqdm
-pip install Mido
-pip install MIDIUtil
+* pip install torch
+* pip install transformers
+* pip install tqdm
+* pip install Mido
+* pip install MIDIUtil
 
 ## Model Architecture
 
