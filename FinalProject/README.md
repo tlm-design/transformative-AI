@@ -45,8 +45,8 @@ The model uses a subset of midi files from the MASTRO dataset converted into JSO
 
 * Temperature: 0.6
 * Maximum length: 1024 tokens
-* Top_k: 30,
-* Top_p: 0.90,
+* Top_k: 30
+* Top_p: 0.90
 
 ## License
 
