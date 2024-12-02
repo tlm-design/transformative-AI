@@ -1,4 +1,4 @@
-# MIDI GPT-2 Generation Model
+# MAI: MIDI MUSIC Generation Model
 This project implements a GPT-2 based model for generating MIDI music sequences using deep learning. The model is trained on MIDI files from the MAESTRO dataset, converted to a special JSON format. The model uses HuggingFace's transformers library for training with a pretrained model.
 
 Included in the project repository are sample midis from the Maestro dataset, training data consisting of encoded midis and a sample of generated songs that were created with the model. All code is included in FinalProjectAI-Music_Generator_Tara.
@@ -44,9 +44,10 @@ The model uses a subset of midi files from the MASTRO dataset converted into JSO
 
 ## Generation Parameters
 
-* Temperature: 0.7 (default)
+* Temperature: 0.6
 * Maximum length: 1024 tokens
-* Sampling with top-k and nucleus sampling
+* Top_k: 30,
+* Top_p: 0.90,
 
 ## License
 
