@@ -22,7 +22,6 @@ The model uses a subset of midi files from the MASTRO dataset converted into JSO
 
 * pip install torch
 * pip install transformers
-* pip install tqdm
 * pip install Mido
 * pip install MIDIUtil
 
