@@ -19,7 +19,7 @@ We initially started working with these 4 composers:
 
 
 Due to data considerations, we scaled back to use these two compsers:
-*  Bach
+*  
 *  Chopin
 
 
@@ -1632,7 +1632,7 @@ Let's start with our first generated sequence.
 
 #Begin Song with initial Prompt
 processor = GENProcessor() #initialize processor
-prompt = "<|START_METADATA|> <|composer_Bachn|><metadata> ticks_per_beat="
+prompt = "<|START_METADATA|> <|composer_Bach|><metadata> ticks_per_beat="
 full_song = generate_music(prompt, loaded_model, tokenizer)
 full_song=adjust_midi_timing(processor.decode_midi_file(full_song))
 
